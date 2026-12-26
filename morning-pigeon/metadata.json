@@ -1,0 +1,6 @@
+{
+  "name": "The Morning Pigeon — Anniversary Letter",
+  "description": "A personal spinning 3D anniversary letter scroll story from Anand to his little Dum cutiepie, featuring twelve memory slides, handwritten pages, a playful game, and keepsake notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
